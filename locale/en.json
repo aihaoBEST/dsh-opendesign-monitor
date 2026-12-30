@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "OpenDesign usage & balance",
+    "description": "Shows OpenDesign Cloud wallet balance, today's spend, and Coding Plan 5-hour and 7-day usage with reset countdowns in a separate card at the sidebar foot. Reads data through the official local vela CLI; install vela and run vela login first. No keys are stored or returned.",
+    "detail": "docs/DETAIL.md"
+  }
+}

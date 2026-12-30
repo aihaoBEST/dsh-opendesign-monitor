@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "OpenDesign 余额与用量",
+    "description": "在左侧栏底部单独显示 OpenDesign Cloud 的钱包余额、今日消费，以及 Coding Plan 的 5 小时 / 7 天用量和重置倒计时。数据通过本机官方 vela CLI 读取，需要先安装 vela 并运行 vela login；插件不保存或回传密钥。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
