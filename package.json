@@ -1,7 +1,7 @@
 {
   "name": "dsh-opendesign-monitor",
-  "version": "0.1.0",
-  "description": "Shows OpenDesign Cloud wallet balance and Coding Plan usage with reset countdowns in a card at the DSH sidebar foot.",
+  "version": "0.1.1",
+  "description": "OpenDesign Cloud balance, Coding Plan quota, 5-hour / 7-day usage and reset countdown card at the DSH sidebar foot. OpenDesign 余额、用量、配额与重置时间监控，支持中英文界面。",
   "type": "module",
   "license": "MIT",
   "author": "aihaoBEST",
@@ -32,7 +32,7 @@
     "LICENSE"
   ],
   "engines": {
-    "dsh": "^0.4.0-rc.1"
+    "dsh": "^0.4.0-rc.2"
   },
   "dsh": {
     "bundle": {
@@ -48,9 +48,27 @@
     "dsh",
     "deepseek-harness",
     "plugin",
+    "dsh-plugin",
+    "deepseek-harness-plugin",
     "opendesign",
+    "opendesign-cloud",
+    "opendesign-usage",
+    "opendesign-balance",
     "usage",
     "balance",
-    "coding-plan"
+    "coding-plan",
+    "coding-plan-quota",
+    "quota",
+    "quota-monitor",
+    "balance-monitor",
+    "usage-monitor",
+    "reset-countdown",
+    "额度",
+    "余额",
+    "用量",
+    "配额",
+    "重置时间",
+    "刷新时间",
+    "监控"
   ]
 }

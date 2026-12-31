@@ -4,6 +4,15 @@
 
 它不依赖 `dsh-usage`、`dsh-balance-hub` 或其他插件，也不修改它们。
 
+## 兼容性
+
+- 适用 DSH：`^0.4.0-rc.2`（已在 DSH 0.4.0-rc.2 验证）。
+- 0.1.0 声明 `^0.4.0-rc.1`；0.1.1 起最低版本提升到 `0.4.0-rc.2`。
+
+## 搜索关键词
+
+OpenDesign 余额 / OpenDesign 用量 / OpenDesign 配额 / Coding Plan 额度 / Coding Plan 用量 / 5 小时窗口 / 7 天窗口 / 重置时间 / 刷新时间 / 余额监控 / 用量监控 / OpenDesign Cloud / vela / DSH 插件 / DeepSeek Harness 插件 / dsh-opendesign-monitor / opendesign-balance / opendesign-usage / quota-monitor。
+
 ## 显示内容
 
 卡片固定在侧栏底部，主题自适应，语言跟随页面：
@@ -118,3 +127,8 @@ Client 半区在侧栏底部创建独立卡片，轮询上述接口。数据全�
 ## License
 
 MIT
+
+## 更新记录
+
+- 0.1.1：支持 DSH 0.4.0-rc.2；增强搜索关键词、别名与描述。
+- 0.1.0：首次发布。
